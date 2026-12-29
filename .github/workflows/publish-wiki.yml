@@ -1,0 +1,28 @@
+# Copies the wiki folder to this repository's GitHub wiki whenever it changes.
+# Links are switched to the repository's current name, so a rename doesn't break them.
+name: Publish wiki
+on:
+  push:
+    branches: [main]
+    paths: ['wiki/**', '.github/workflows/publish-wiki.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish-wiki
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the pages to the wiki
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.wiki.git" "$RUNNER_TEMP/wiki"
+          cp -r wiki/. "$RUNNER_TEMP/wiki/"
+          cd "$RUNNER_TEMP/wiki"
+          sed -i -E "s#https://github\.com/xanthian/Culinary-(corner|quarter)-wiki/#https://github.com/$GITHUB_REPOSITORY/#gI" ./*.md
+          git add -A
+          if git diff --cached --quiet; then echo "Already up to date"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update the player guide"
+          git push origin HEAD

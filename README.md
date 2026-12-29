@@ -4,7 +4,7 @@ Culinary Quarter is a Minecraft: Java Edition mod that turns a village into a bu
 
 > **Culinary Quarter is still being designed.** There is nothing to download yet, and names and numbers here may change.
 
-**[Read the player guide on the wiki](https://github.com/xanthian/Culinary-corner-wiki/wiki)**
+**[Read the player guide on the wiki](../../wiki)**
 
 ## What's in the mod
 
@@ -23,7 +23,7 @@ Culinary Quarter is a Minecraft: Java Edition mod that turns a village into a bu
 3. Eat what it makes, or sell it to Tilly for Trade XP.
 4. Spend the Trade XP on the next tier.
 
-[Getting started](https://github.com/xanthian/Culinary-corner-wiki/wiki/Getting-Started) covers this step by step.
+[Getting started](../../wiki/Getting-Started) covers this step by step.
 
 ## Versions
 
@@ -31,9 +31,9 @@ Planned for Minecraft: Java Edition on Fabric, Forge and NeoForge. The Minecraft
 
 ## About this repository
 
-It holds this readme and the [wiki](https://github.com/xanthian/Culinary-corner-wiki/wiki). The mod's code will be in a separate repository.
+It holds this readme and the [wiki](../../wiki). The mod's code will be in a separate repository.
 
-The wiki's pages are kept in the `wiki` folder. Run `publish-wiki.ps1` in PowerShell to copy them to the wiki.
+The wiki's pages are kept in the `wiki` folder. They are copied to the wiki by themselves whenever they change, so edit them there and not on the wiki.
 
 ## Licence
 
