@@ -33,6 +33,8 @@ Planned for Minecraft: Java Edition on Fabric, Forge and NeoForge. The Minecraft
 
 It holds this readme and the [wiki](https://github.com/xanthian/Culinary-corner-wiki/wiki). The mod's code will be in a separate repository.
 
+The wiki's pages are kept in the `wiki` folder. Run `publish-wiki.ps1` in PowerShell to copy them to the wiki.
+
 ## Licence
 
 Copyright © 2026. All rights reserved.
