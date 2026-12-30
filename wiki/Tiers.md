@@ -20,11 +20,11 @@ The last four tiers come from faraway places.
 
 ## How tiers work
 
-- Each station has its own tier. You buy tiers from [Tilly](https://github.com/xanthian/Culinary-corner-wiki/wiki/Tilly).
+- Each station has its own tier. You buy tiers from [Tilly](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly).
 - A recipe only needs items of its own tier or lower.
 - Higher tiers need more time and ingredients, but make more.
 - A batch takes 20 seconds at tier 1 and 115 at tier 20.
-- 12 basics, like [Flour](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mill#tier-1), make 1 more a batch per tier.
+- 12 basics, like [Flour](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mill#tier-1), make 1 more a batch per tier.
 
 ## How stations look
 
@@ -37,21 +37,21 @@ The last four tiers come from faraway places.
 | Wired | 17 to 20 |
 | Electric | 20, if you choose electricity |
 
-The Electric look comes with [electricity](https://github.com/xanthian/Culinary-corner-wiki/wiki/Electricity), which is your choice at tier 20.
+The Electric look comes with [electricity](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity), which is your choice at tier 20.
 
 ## The 12 basics
 
 These make 1 more per batch for each tier their station is above the item's own tier.
 
-- [Spring Water](https://github.com/xanthian/Culinary-corner-wiki/wiki/Well-and-Pond#tier-5)
-- [Rock Salt](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mine#tier-1)
-- [Potter's Clay](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mine#tier-2)
-- [Quartz Sand](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mine#tier-4)
-- [Fine Salt](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mine#tier-5)
-- [Milk Curds](https://github.com/xanthian/Culinary-corner-wiki/wiki/Dairy-Barn#tier-1)
-- [Cream](https://github.com/xanthian/Culinary-corner-wiki/wiki/Dairy-Barn#tier-5)
-- [Butter](https://github.com/xanthian/Culinary-corner-wiki/wiki/Dairy-Barn#tier-6)
-- [Flour](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mill#tier-1)
-- [Clay Bowl](https://github.com/xanthian/Culinary-corner-wiki/wiki/Kiln#tier-1)
-- [Glass Jar](https://github.com/xanthian/Culinary-corner-wiki/wiki/Kiln#tier-4)
-- [Herb Bundle](https://github.com/xanthian/Culinary-corner-wiki/wiki/Spice-Table#tier-1)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/spring-water.png" width="24" height="24" alt=""> [Spring Water](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Well-and-Pond#tier-5)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/rock-salt.png" width="24" height="24" alt=""> [Rock Salt](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mine#tier-1)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/potters-clay.png" width="24" height="24" alt=""> [Potter's Clay](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mine#tier-2)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/quartz-sand.png" width="24" height="24" alt=""> [Quartz Sand](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mine#tier-4)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/fine-salt.png" width="24" height="24" alt=""> [Fine Salt](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mine#tier-5)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/milk-curds.png" width="24" height="24" alt=""> [Milk Curds](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Dairy-Barn#tier-1)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/cream.png" width="24" height="24" alt=""> [Cream](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Dairy-Barn#tier-5)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/butter.png" width="24" height="24" alt=""> [Butter](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Dairy-Barn#tier-6)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/flour.png" width="24" height="24" alt=""> [Flour](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mill#tier-1)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/clay-bowl.png" width="24" height="24" alt=""> [Clay Bowl](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Kiln#tier-1)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/glass-jar.png" width="24" height="24" alt=""> [Glass Jar](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Kiln#tier-4)
+- <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/herb-bundle.png" width="24" height="24" alt=""> [Herb Bundle](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Spice-Table#tier-1)

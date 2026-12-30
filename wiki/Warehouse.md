@@ -1,10 +1,10 @@
-<img src="https://github.com/xanthian/Culinary-corner-wiki/wiki/images/warehouse.jpg" width="420" alt="The warehouse">
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/warehouse.jpg" width="420" alt="The warehouse">
 
 One big chest that every station within 16 blocks shares. Your goods go back into it.
 
 **How to craft it**
 
-<img src="https://github.com/xanthian/Culinary-corner-wiki/wiki/images/craft-warehouse.png" width="236" alt="Crafting grid for Warehouse">
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/craft-warehouse.png" width="236" alt="Crafting grid for Warehouse">
 
 | | | |
 |---|---|---|
@@ -22,9 +22,11 @@ One big chest that every station within 16 blocks shares. Your goods go back int
 
 ## Storage settings
 
-- **Make up to:** A station stops cooking an item once you have this many.
-- **Keep at least:** Tilly won't sell below this. Stations can still use them.
-- **Chest button:** Green takes ingredients for you. Grey means you fill it by hand.
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-up.png" width="32" height="32" alt=""> | **Make up to** | A station stops cooking an item once you have this many. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-tilly.png" width="32" height="32" alt=""> | **Keep at least** | Tilly won't sell below this. Stations can still use them. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-cheston.png" width="32" height="32" alt=""> | **Chest button** | Green takes ingredients for you. Grey means you fill it by hand. |
 
 ## Good to know
 

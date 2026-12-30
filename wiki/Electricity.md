@@ -7,7 +7,7 @@ At tier 20 a station can run without its villager, if you want.
 
 ## What changes
 
-<img src="https://github.com/xanthian/Culinary-corner-wiki/wiki/images/solar.jpg" width="420" alt="A solar battery">
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/solar.jpg" width="420" alt="A solar battery">
 
 - It works day and night, and 10% faster.
 - One battery runs 4 stations, and lasts them 5 days with no sun.
@@ -16,9 +16,11 @@ At tier 20 a station can run without its villager, if you want.
 
 ## Station lamps
 
-- **Cyan:** The station has power.
-- **Amber:** The battery is flat. The station keeps its batch and carries on once it charges.
-- **Dark:** Nothing is connected.
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-lamp.png" width="32" height="32" alt=""> | **Cyan** | The station has power. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-amber.png" width="32" height="32" alt=""> | **Amber** | The battery is flat. The station keeps its batch and carries on once it charges. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-dark.png" width="32" height="32" alt=""> | **Dark** | Nothing is connected. |
 
 ## Sun and storage
 

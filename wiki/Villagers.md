@@ -18,10 +18,12 @@
 
 The villager's picture on the station's screen shows why.
 
-- **Asleep:** It's night. Work carries on at sunrise.
-- **No villager:** Bring one with no job within 48 blocks.
-- **A red slot:** An ingredient has run out. Look it up in the [item list](https://github.com/xanthian/Culinary-corner-wiki/wiki/Item-List).
-- **No room:** The batch is done, but your chests are full.
-- **Chest button off:** It's grey, so you fill the station by hand.
-- **You're too far away:** Stations pause, just as furnaces do.
-- **Amber lamp:** The [battery](https://github.com/xanthian/Culinary-corner-wiki/wiki/Electricity) is flat. Wait for it to charge.
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-moon.png" width="32" height="32" alt=""> | **Asleep** | It's night. Work carries on at sunrise. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-nobody.png" width="32" height="32" alt=""> | **No villager** | Bring one with no job within 48 blocks. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-red.png" width="32" height="32" alt=""> | **A red slot** | An ingredient has run out. Look it up in the [item list](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Item-List). |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/chest.png" width="32" height="32" alt=""> | **No room** | The batch is done, but your chests are full. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-chestoff.png" width="32" height="32" alt=""> | **Chest button off** | It's grey, so you fill the station by hand. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-far.png" width="32" height="32" alt=""> | **You're too far away** | Stations pause, just as furnaces do. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-amber.png" width="32" height="32" alt=""> | **Amber lamp** | The [battery](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity) is flat. Wait for it to charge. |

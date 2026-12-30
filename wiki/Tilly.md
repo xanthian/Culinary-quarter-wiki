@@ -1,10 +1,10 @@
-<img src="https://github.com/xanthian/Culinary-corner-wiki/wiki/images/stall.jpg" width="420" alt="Tilly's stall">
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/stall.jpg" width="420" alt="Tilly's stall">
 
 Tilly is a copper robot who buys anything your stations make.
 
 **How to craft it**
 
-<img src="https://github.com/xanthian/Culinary-corner-wiki/wiki/images/craft-tillys-stall.png" width="236" alt="Crafting grid for Tilly's stall">
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/craft-tillys-stall.png" width="236" alt="Crafting grid for Tilly's stall">
 
 | | | |
 |---|---|---|
@@ -14,11 +14,11 @@ Tilly is a copper robot who buys anything your stations make.
 
 ## Selling
 
-- Tilly finds goods in chests and barrels within 16 blocks, and in the [warehouse](https://github.com/xanthian/Culinary-corner-wiki/wiki/Warehouse).
+- Tilly finds goods in chests and barrels within 16 blocks, and in the [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse).
 - Tick what to sell, set how many to keep, and press Sell.
-- Finished dishes pay most. [Flour](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mill#tier-1) and other ingredients pay less.
+- Finished dishes pay most. [Flour](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mill#tier-1) and other ingredients pay less.
 - Raw crops, seeds and Minecraft's own items can't be sold.
-- Basics like [Butter](https://github.com/xanthian/Culinary-corner-wiki/wiki/Dairy-Barn#tier-6) are capped at 64 a day.
+- Basics like [Butter](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Dairy-Barn#tier-6) are capped at 64 a day.
 
 ## Stall ranks
 
@@ -30,7 +30,7 @@ It ranks up for free when any station reaches these tiers.
 | 5 | **Timber** | Takes goods from hoppers |
 | 9 | **Stone** | Adds a daily request |
 | 13 | **Copper** | Can sell every morning |
-| 17 | **Electric** | Sells the [solar battery](https://github.com/xanthian/Culinary-corner-wiki/wiki/Electricity) |
+| 17 | **Electric** | Sells the [solar battery](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity) |
 
 ## Daily request
 
@@ -72,5 +72,5 @@ Taking one station from tier 1 to tier 20 costs 265,110 Trade XP.
 
 - Tilly sells every seed in packs of 4.
 - Tier 1 seeds are always there. The rest arrive once any station reaches their tier.
-- You can't craft [crops](https://github.com/xanthian/Culinary-corner-wiki/wiki/Crops-and-Trees) into seeds.
-- The [Well & Pond](https://github.com/xanthian/Culinary-corner-wiki/wiki/Well-and-Pond) and the [Mine](https://github.com/xanthian/Culinary-corner-wiki/wiki/Mine) grow 7 plants inside. A batch uses 1 seed, and gives it back 3 times out of 4.
+- You can't craft [crops](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Crops-and-Trees) into seeds.
+- The [Well & Pond](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Well-and-Pond) and the [Mine](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mine) grow 7 plants inside. A batch uses 1 seed, and gives it back 3 times out of 4.
