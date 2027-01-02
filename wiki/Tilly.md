@@ -40,7 +40,7 @@ It ranks up for free as its nearest [warehouse](https://github.com/xanthian/Culi
 | 13 | **Copper** | Adds a second Epic deal |
 | 17 | **Electric** | Adds a third Epic deal |
 
-A stall with no warehouse nearby is Scrap.
+A new stall with no warehouse nearby is Scrap. A rank never goes down, and everyone shares it. Break a stall and place it somewhere else, and it keeps its rank.
 
 ## Daily deals
 
@@ -101,7 +101,7 @@ Taking one station from tier 1 to tier 20 costs 265,110 Trade XP.
 - [Electricity](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity) adds 10% more.
 - A station you break keeps its stars.
 - Your first star, your first 5 on one station and all 65 each earn a [reward](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Achievements).
-- Tilly turns gold for you once all 13 of your stations have 5 stars. Players who haven't done it still see her normal look.
+- Tilly turns gold for everyone once all 13 stations near her stall have 5 stars. She stays gold, even if you move her.
 
 <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/tilly-gold.png" width="480" alt="Tilly in gold">
 

@@ -22,7 +22,7 @@ It fills a space 2 blocks wide, 2 deep and 2 high.
 - Its tier is the average of all 13 stations, so it grows by itself.
 - Stations and [Tilly](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly) each use only the nearest warehouse within 16 blocks. The blue button shows its range.
 - Finished goods go only into the warehouse. With no warehouse, or a full one, they wait in the station.
-- Break it and it keeps everything inside.
+- Break it and it keeps its tier and everything inside.
 
 <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/looks-warehouse.png" width="800" alt="The warehouse at tiers 1, 5, 9, 13 and 17">
 
