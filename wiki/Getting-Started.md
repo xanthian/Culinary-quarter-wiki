@@ -15,10 +15,13 @@ You're given the Culinary Quarter Guidebook when you first join a world. If you 
 
 ## Placing stations
 
-Hold a station, the [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse) or [Tilly's stall](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly) to see the space it needs. Green means it fits. Red means something is in the way.
+Hold a station, the [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse), [Tilly's stall](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly) or a [solar battery](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity) to see the space it needs. Green means it fits. Red means something is in the way.
+
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/outline-fits.png" width="360" alt="A green outline where a station fits"> <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/outline-blocked.png" width="360" alt="A red outline where a block is in the way">
 
 - A station's outline is 2 blocks wide, to leave room for the robot arm it gets with [electricity](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity).
-- Red is only a warning for stations, so you can still place them.
+- A solar battery's outline is 1 block wide and 2 high.
+- Red is only a warning for stations and solar batteries, so you can still place them.
 - The blue button on a station's screen shows its 16 block range.
 
 ## Your first sales

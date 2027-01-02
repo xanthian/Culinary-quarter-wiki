@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/stall.jpg" width="420" alt="Tilly's stall">
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/tillys-stall.png" width="420" alt="Tilly's stall">
 
 Tilly is a copper robot who buys anything your stations make.
 
 **How to craft it**
 
-<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/craft-tillys-stall.png" width="236" alt="Crafting grid for Tilly's stall">
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/crafting-tillys-stall.png" width="236" alt="Crafting grid for Tilly's stall">
 
 | | | |
 |---|---|---|
@@ -16,6 +16,8 @@ It needs a space 3 blocks wide, 2 deep and 4 high.
 
 ## Selling
 
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/screen-tilly-sell.png" width="600" alt="Tilly's sell page">
+
 - Tilly buys from your inventory first, then the nearest [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse) within 16 blocks. She doesn't sell from chests.
 - Tick what to sell, set how many to keep, and press Sell.
 - Finished dishes pay most. [Flour](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mill#tier-1) and other ingredients pay less.
@@ -25,6 +27,8 @@ It needs a space 3 blocks wide, 2 deep and 4 high.
 Every player has their own Trade XP, ticked goods, Keep amounts and daily limits.
 
 ## Stall ranks
+
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/looks-tillys-stall.png" width="800" alt="Tilly's stall at all five ranks">
 
 It ranks up for free as its nearest [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse) reaches these tiers. Each rank has its own look.
 
@@ -51,6 +55,8 @@ Up to five dishes a day pay more. They change at sunrise, and are always dishes 
 Your base can sell 64 of each at the deal price every day, shared by everyone there. After that, the dish sells at its usual price.
 
 ## Spending Trade XP
+
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/screen-tilly-upgrades.png" width="600" alt="Tilly's upgrade page">
 
 All your Trade XP goes into one pool. Spend it on any station within 16 blocks of the stall.
 
@@ -79,6 +85,8 @@ All your Trade XP goes into one pool. Spend it on any station within 16 blocks o
 Taking one station from tier 1 to tier 20 costs 265,110 Trade XP.
 
 ## Seeds
+
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/screen-tilly-shop.png" width="600" alt="Tilly's shop">
 
 - Tilly sells every seed in packs of 4.
 - Tier 1 seeds are always there. The rest arrive once a station near the stall reaches their tier.
