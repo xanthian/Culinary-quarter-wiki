@@ -101,6 +101,9 @@ Taking one station from tier 1 to tier 20 costs 265,110 Trade XP.
 - [Electricity](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity) adds 10% more.
 - A station you break keeps its stars.
 - Your first star, your first 5 on one station and all 65 each earn a [reward](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Achievements).
+- Tilly turns gold when all 13 stations within 16 blocks of her stall have 5 stars.
+
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/tilly-gold.png" width="480" alt="Tilly in gold">
 
 ## Minecraft XP
 

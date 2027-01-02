@@ -22,8 +22,11 @@ All 13 stations, in the order they're numbered in the guide book. Each page show
 - **Right-click** a recipe or ingredient to see which other recipes use it.
 - **Tier bar:** point at it to see your Trade XP towards the next tier.
 - **Ingredients:** point at one to see where it comes from.
+- **Preview:** while the finished goods slot is empty, it shows the chosen dish faded. Point at it to see its hunger, saturation, healing and buffs.
 - **Chest button:** green takes ingredients from the [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse) and any chest touching the station. Grey means you fill it by hand.
 - **Blue button:** shows the station's 16 block range in the world.
+
+<img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/dish-preview.png" width="570" alt="Pointing at the faded dish in a Mill">
 
 ## Good to know
 

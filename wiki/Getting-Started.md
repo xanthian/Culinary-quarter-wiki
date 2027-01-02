@@ -2,7 +2,7 @@
 
 Stations cook, villagers run them, and Tilly buys what they make.
 
-You're given the Culinary Quarter Guidebook when you first join a world. If you lose it, craft another from a book and wheat.
+You're given the Culinary Quarter Guidebook when you first join a world, unless you're already carrying one. If you lose it, craft another from a book and wheat.
 
 | | | |
 |---|---|---|
