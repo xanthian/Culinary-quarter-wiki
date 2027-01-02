@@ -12,37 +12,47 @@ Tilly is a copper robot who buys anything your stations make.
 | Copper Ingot | Block of Copper | Copper Ingot |
 | Planks | Chest | Planks |
 
+It needs a space 3 blocks wide, 2 deep and 4 high.
+
 ## Selling
 
-- Tilly finds goods in chests and barrels within 16 blocks, and in the [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse).
+- Tilly buys from your inventory first, then the nearest [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse) within 16 blocks. She doesn't sell from chests.
 - Tick what to sell, set how many to keep, and press Sell.
 - Finished dishes pay most. [Flour](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mill#tier-1) and other ingredients pay less.
 - Raw crops, seeds and Minecraft's own items can't be sold.
 - Basics like [Butter](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Dairy-Barn#tier-6) are capped at 64 a day.
 
+Every player has their own Trade XP, ticked goods, Keep amounts and daily limits.
+
 ## Stall ranks
 
-It ranks up for free when any station reaches these tiers.
+It ranks up for free as its nearest [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse) reaches these tiers. Each rank has its own look.
 
-| Tier | Name | What it brings |
+| Warehouse tier | Name | What it brings |
 |---|---|---|
-| 1 | **Scrap** | Buys goods, sells seeds and tiers |
-| 5 | **Timber** | Takes goods from hoppers |
-| 9 | **Stone** | Adds a daily request |
-| 13 | **Copper** | Can sell every morning |
-| 17 | **Electric** | Sells the [solar battery](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity) |
+| 1 | **Scrap** | One Uncommon deal a day |
+| 5 | **Timber** | Adds a Rare deal |
+| 9 | **Stone** | Adds an Epic deal |
+| 13 | **Copper** | Adds a second Epic deal |
+| 17 | **Electric** | Adds a third Epic deal |
 
-## Daily request
+A stall with no warehouse nearby is Scrap.
 
-From rank 3, one item each day is marked in gold. Tilly pays double for it.
+## Daily deals
 
-## Morning sales
+Up to five dishes a day pay more. They change at sunrise, and are always dishes your stations can already make.
 
-From rank 4, Tilly can sell your ticked goods once each morning, and restock the seeds you choose. It's off until you switch it on.
+| Deal | Pays |
+|---|---:|
+| Uncommon | +25% |
+| Rare | +50% |
+| Epic | +100% |
+
+Your base can sell 64 of each at the deal price every day, shared by everyone there. After that, the dish sells at its usual price.
 
 ## Spending Trade XP
 
-All your Trade XP goes into one pool. Spend it on any station you like.
+All your Trade XP goes into one pool. Spend it on any station within 16 blocks of the stall.
 
 | To reach tier | Trade XP |
 |---:|---:|
@@ -71,6 +81,20 @@ Taking one station from tier 1 to tier 20 costs 265,110 Trade XP.
 ## Seeds
 
 - Tilly sells every seed in packs of 4.
-- Tier 1 seeds are always there. The rest arrive once any station reaches their tier.
+- Tier 1 seeds are always there. The rest arrive once a station near the stall reaches their tier.
+- Your first stall comes with 4 Pea Seeds, 4 Apple Pips and 4 Acorns.
 - You can't craft [crops](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Crops-and-Trees) into seeds.
 - The [Well & Pond](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Well-and-Pond) and the [Mine](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Mine) grow 7 plants inside. A batch uses 1 seed, and gives it back 3 times out of 4.
+
+## Mastery stars
+
+- A tier 20 station can earn 5 stars. Tilly sells them for 250,000 Trade XP each.
+- Each star makes it 5% faster, up to 25%.
+- [Electricity](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity) adds 10% more.
+- A station you break keeps its stars.
+- Your first star, your first 5 on one station and all 65 each earn a [reward](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Achievements).
+
+## Minecraft XP
+
+- Tilly sells it from the start: 1 XP for 100 Trade XP.
+- It only works one way. Minecraft XP never buys Trade XP.

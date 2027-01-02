@@ -1,13 +1,17 @@
 You grow these yourself, as you always do in Minecraft.
 
 - Most crops need farmland.
-- Fruit trees blossom, then ripen on the branch.
+- Fruit trees blossom, then ripen on the branch. Right-click ripe leaves to pick the fruit, and they start again.
+- Tree leaves sometimes drop their own seed when they break.
+- Hang a glass bottle on a maple trunk to collect Maple Sap.
+- Use an axe on cinnamon logs for Cinnamon Bark.
+- Right-click ripe coconuts, coffee bushes, grape vines and dragonfruit to pick them.
 - [Tilly](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly) sells all the seeds.
 - Raw crops can't be sold. Cook them first.
 
 <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/crops-farm.png" width="420" alt="Farm crops at harvest"> <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/crops-orchard.png" width="420" alt="Fruit trees, cactus and grapes">
 
-Tilly sells seeds in packs of 4. Seeds above tier 1 arrive once any of your stations reaches their tier.
+Tilly sells seeds in packs of 4. Seeds above tier 1 arrive once a station near her stall reaches their tier.
 
 ### Tier 1
 
@@ -31,13 +35,13 @@ Tilly sells seeds in packs of 4. Seeds above tier 1 arrive once any of your stat
 | | Crop | Plant | Where it grows | 4 seeds cost | Used in |
 |---|---|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/potato.png" width="32" height="32" alt=""> | **Potato** (Minecraft) | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/potato.png" width="24" height="24" alt=""> Potato | Farmland, as in Minecraft | 56 | 13 recipes |
-| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/cocoa-beans.png" width="32" height="32" alt=""> | **Cocoa Beans** (Minecraft) | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/cocoa-beans.png" width="24" height="24" alt=""> Cocoa Beans | On jungle logs, as in Minecraft | 56 | 2 recipes |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/cocoa-beans.png" width="32" height="32" alt=""> | **Cocoa Beans** (Minecraft) | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/cocoa-beans.png" width="24" height="24" alt=""> Cocoa Beans | On jungle logs, as in Minecraft | 56 | 1 recipe |
 
 ### Tier 4
 
 | | Crop | Plant | Where it grows | 4 seeds cost | Used in |
 |---|---|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/beetroot.png" width="32" height="32" alt=""> | **Beetroot** (Minecraft) | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/beetroot-seeds.png" width="24" height="24" alt=""> Beetroot Seeds | Farmland, as in Minecraft | 68 | 8 recipes |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/beetroot.png" width="32" height="32" alt=""> | **Beetroot** (Minecraft) | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/beetroot-seeds.png" width="24" height="24" alt=""> Beetroot Seeds | Farmland, as in Minecraft | 68 | 9 recipes |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/bedside-lettuce.png" width="32" height="32" alt=""> | **Bedside Lettuce** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/lettuce-seeds.png" width="24" height="24" alt=""> Lettuce Seeds | Farmland | 68 | 2 recipes |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/brown-mushroom.png" width="32" height="32" alt=""> | **Brown Mushroom** (Minecraft) | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/brown-mushroom.png" width="24" height="24" alt=""> Brown Mushroom | In the dark, as in Minecraft | 68 | 14 recipes |
 
@@ -52,7 +56,7 @@ Tilly sells seeds in packs of 4. Seeds above tier 1 arrive once any of your stat
 
 | | Crop | Plant | Where it grows | 4 seeds cost | Used in |
 |---|---|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/rice.png" width="32" height="32" alt=""> | **Rice** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/rice-seedlings.png" width="24" height="24" alt=""> Rice Seedlings | In shallow water | 100 | 10 recipes |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/rice.png" width="32" height="32" alt=""> | **Rice** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/rice-seedlings.png" width="24" height="24" alt=""> Rice Seedlings | In shallow water | 100 | 9 recipes |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/hazelnut.png" width="32" height="32" alt=""> | **Hazelnut** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/hazelnut-seedling.png" width="24" height="24" alt=""> Hazelnut Seedling | Tree | 100 | 10 recipes |
 
 ### Tier 7
@@ -82,7 +86,7 @@ Tilly sells seeds in packs of 4. Seeds above tier 1 arrive once any of your stat
 
 | | Crop | Plant | Where it grows | 4 seeds cost | Used in |
 |---|---|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/grapes.png" width="32" height="32" alt=""> | **Grapes** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/grape-pips.png" width="24" height="24" alt=""> Grape Pips | Vine | 208 | 8 recipes |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/grapes.png" width="32" height="32" alt=""> | **Grapes** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/grape-pips.png" width="24" height="24" alt=""> Grape Pips | Vine | 208 | 9 recipes |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/olive.png" width="32" height="32" alt=""> | **Olive** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/olive-stones.png" width="24" height="24" alt=""> Olive Stones | Tree | 208 | 5 recipes |
 
 ### Tier 11
@@ -90,7 +94,7 @@ Tilly sells seeds in packs of 4. Seeds above tier 1 arrive once any of your stat
 | | Crop | Plant | Where it grows | 4 seeds cost | Used in |
 |---|---|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/soybean.png" width="32" height="32" alt=""> | **Soybean** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/soybean-seeds.png" width="24" height="24" alt=""> Soybean Seeds | Farmland | 248 | 9 recipes |
-| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/orange.png" width="32" height="32" alt=""> | **Orange** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/orange-pips.png" width="24" height="24" alt=""> Orange Pips | Tree | 248 | 9 recipes |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/orange.png" width="32" height="32" alt=""> | **Orange** | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/orange-pips.png" width="24" height="24" alt=""> Orange Pips | Tree | 248 | 8 recipes |
 
 ### Tier 12
 

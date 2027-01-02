@@ -23,4 +23,5 @@
 - [Meals and buffs](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Meals-and-Buffs)
 - [Recipe cards](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Recipe-Cards)
 - [Electricity](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity)
+- [Achievements](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Achievements)
 - [Item list](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Item-List)

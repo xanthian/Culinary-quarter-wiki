@@ -10,12 +10,13 @@ Culinary Quarter is a Minecraft: Java Edition mod that turns a village into a bu
 - [Tiers](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tiers): What the 20 tiers bring, and how they work
 - [Stations](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Stations): The 13 stations and everything they make
 - [Villagers](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Villagers): How villagers take a job, and what to do if work stops
-- [Tilly](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly): Selling, stall ranks, seeds and upgrade costs
+- [Tilly](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly): Selling, daily deals, upgrade costs, seeds and mastery stars
 - [Warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse): Shared storage for all your stations
 - [Crops and trees](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Crops-and-Trees): What you can grow, and where
 - [Meals and buffs](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Meals-and-Buffs): What food does for you, and which meals give which buff
 - [Recipe cards](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Recipe-Cards): Rare and epic recipes, and where to find them
 - [Electricity](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Electricity): Running stations day and night at tier 20
+- [Achievements](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Achievements): What to aim for, and what you get
 - [Item list](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Item-List): Every item from A to Z
 
 ## Stations

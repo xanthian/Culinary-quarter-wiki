@@ -12,26 +12,35 @@ One big chest that every station within 16 blocks shares. Your goods go back int
 | Chest | Barrel | Chest |
 | Log | Planks | Log |
 
+It fills a space 2 blocks wide, 2 deep and 2 high.
+
 ## How it works
 
-- It has 54 slots at tier 1 and 909 at tier 20.
+- It has 54 slots at tier 1, and 50 more for each tier after that. That makes 1,004 at tier 20, so a stack of every item fits.
 - Its tier is the average of all 13 stations, so it grows by itself.
-- Chests and barrels within 16 blocks add extra space.
-- No warehouse yet? A station uses a chest touching it.
+- Stations and [Tilly](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly) each use only the nearest warehouse within 16 blocks. The blue button shows its range.
+- Finished goods go only into the warehouse. With no warehouse, or a full one, they wait in the station.
 - Break it and it keeps everything inside.
+
+## Chests
+
+- A chest or barrel touching a station can hold that station's ingredients.
+- The station takes from its chest first, then the warehouse.
+- Finished goods never go into a chest.
+- A trapped chest stays private.
+- Shulker boxes and ender chests don't work.
 
 ## Storage settings
 
 | | | |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-up.png" width="32" height="32" alt=""> | **Make up to** | A station stops cooking an item once you have this many. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-up.png" width="32" height="32" alt=""> | **Make up to** | Stations stop at this many: 64 for the [12 basics](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tiers#the-12-basics), 256 for the rest. 0 means no limit. |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-tilly.png" width="32" height="32" alt=""> | **Keep at least** | Tilly won't sell below this. Stations can still use them. |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ui-cheston.png" width="32" height="32" alt=""> | **Chest button** | Green takes ingredients for you. Grey means you fill it by hand. |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/face-2.png" width="32" height="32" alt=""> | **Stations tab** | Shows what each station is making or waiting for. |
 
 ## Good to know
 
 - Two water blocks side by side in range give stations endless water.
 - 64 milk buckets fit in one slot.
 - Empty buckets come back.
-- A trapped chest stays private.
-- Shulker boxes, ender chests and hoppers don't join.

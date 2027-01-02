@@ -15,3 +15,17 @@ All 13 stations, in the order they're numbered in the guide book. Each page show
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/face-11.png" width="32" height="32" alt=""> | [Grill](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Grill) | Ash | Grill cook | Grilled, fried and roasted food |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/face-12.png" width="32" height="32" alt=""> | [Stove](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Stove) | Biscuit | Baker | Bread, pastry, pies, cakes |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/face-13.png" width="32" height="32" alt=""> | [Artisan Table](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Artisan-Table) | Artie | Head chef | Finished meals and sweets that combine the other stations |
+
+## On a station's screen
+
+- **Recipes:** blue borders are rare, purple are epic, and yellow are other dishes that give a [buff](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Meals-and-Buffs).
+- **Right-click** a recipe or ingredient to see which other recipes use it.
+- **Tier bar:** point at it to see your Trade XP towards the next tier.
+- **Ingredients:** point at one to see where it comes from.
+- **Chest button:** green takes ingredients from the [warehouse](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Warehouse) and any chest touching the station. Grey means you fill it by hand.
+- **Blue button:** shows the station's 16 block range in the world.
+
+## Good to know
+
+- Stations give back empty buckets and bottles with the finished goods.
+- A station you break keeps its tier and its [mastery stars](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly#mastery-stars).

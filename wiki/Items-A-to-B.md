@@ -16,8 +16,8 @@
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/apple-milkshake.png" width="24" height="24" alt=""> | [Apple Milkshake](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Dairy-Barn#tier-1) | Dairy Barn | 1 |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/apple-sauce.png" width="24" height="24" alt=""> | [Apple Sauce](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Simmering-Pot#tier-1) | Simmering Pot | 1 |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/apple-wrap.png" width="24" height="24" alt=""> | [Apple Wrap](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Artisan-Table#tier-1) | Artisan Table | 1 |
-| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ashs-comet-platter.png" width="24" height="24" alt=""> | [Ash's Comet Platter](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Grill#tier-20) | Grill | 20 |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ash-aged-steak.png" width="24" height="24" alt=""> | [Ash-Aged Steak](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Grill#tier-6) | Grill | 6 |
+| <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/ashs-comet-platter.png" width="24" height="24" alt=""> | [Ash's Comet Platter](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Grill#tier-20) | Grill | 20 |
 | <img src="https://raw.githubusercontent.com/wiki/xanthian/Culinary-quarter-wiki/images/items/aubergine.png" width="24" height="24" alt=""> | [Aubergine](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Crops-and-Trees#tier-12) | You grow it | 12 |
 
 ## B

@@ -10,10 +10,13 @@ Culinary Quarter is a Minecraft: Java Edition mod that turns a village into a bu
 
 - **13 stations:** Well & Pond, Mine, Dairy Barn, Dryer, Mill, Kiln, Spice Table, Pickling Jar, Brew Keg, Simmering Pot, Grill, Stove and Artisan Table.
 - **A villager for each one:** every station has its own named villager, with an outfit to match the job.
-- **799 recipes:** each station has 20 tiers, with 2 to 4 recipes to unlock at each one. 65 of them are rare or epic, and are found as cards in treasure chests.
+- **800 recipes:** each station has 20 tiers, with 2 to 4 recipes to unlock at each one. 65 of them are rare or epic, and are found as cards in treasure chests.
 - **Stations that rely on each other:** what one station makes, another one needs.
 - **38 new crops, trees and plants:** they grow alongside Minecraft's own.
 - **Tilly:** a copper robot who buys your goods for Trade XP, which pays for upgrades and seeds.
+- **A warehouse:** every station in range shares it.
+- **103 achievements:** some come with a reward.
+- **A guidebook:** everything above, in the game.
 - **Electricity:** at tier 20 a station can run on solar power, day and night, if you want it to.
 
 ## How it works

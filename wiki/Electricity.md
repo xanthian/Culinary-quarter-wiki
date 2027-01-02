@@ -1,9 +1,9 @@
 At tier 20 a station can run without its villager, if you want.
 
-1. Buy a solar battery from Tilly for 40,000 Trade XP.
-2. Place it under open sky in the Overworld.
-3. Click it, then a tier 20 station within 16 blocks, to hang a cable.
-4. Tick the plug box on the station's screen.
+1. Buy a solar battery from [Tilly](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Tilly) for 40,000 Trade XP. She sells it once a station near her stall reaches tier 20.
+2. Place it under open sky in the Overworld, within 16 blocks of your stations.
+3. Tick the plug box on a tier 20 station's screen. It joins the nearest battery with a free place, with no cables.
+4. Click a station on the battery's screen to find it.
 
 ## What changes
 
@@ -28,3 +28,5 @@ At tier 20 a station can run without its villager, if you want.
 - Rain halves the power. A thunderstorm quarters it.
 - A station only uses power while it's cooking.
 - To run all 13 stations, you need 4 batteries.
+- A battery you break keeps its charge.
+- Glass above a battery doesn't block the sun.

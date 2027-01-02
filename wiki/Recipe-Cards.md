@@ -1,31 +1,39 @@
 65 recipes can't be bought. You find their cards in treasure chests.
 
-- 39 rare dishes sell for more than normal ones.
-- 26 epic dishes remake an earlier dish, with a buff.
-- Find cards at any time. Cook them from tier 17.
-- At least 1 in 5 of the right chests has a card, never one you've found.
+- 36 rare dishes, with blue names, need tier 17.
+- 29 epic dishes, with purple names, need tier 18 to 20.
+- Right-click a card to see it, then press Learn. This uses it up.
+- Find and learn cards at any time. You can cook them once the station reaches their tier.
+- Each player learns their own recipes.
+
+## Finding cards
+
+- The right chests have a 15% chance of a new card. If you open four in a row without one, the fifth always has one.
+- They also have a 3% chance of a card you already know, which you can give away.
+- Learning 10, 25, 40 and 55 cards each gives you a card you don't have yet.
+- Learning all 65 is half of what you need for the [legendary recipe](https://github.com/xanthian/Culinary-quarter-wiki/wiki/Artisan-Table#legendary-recipe).
 
 ## Where to look
 
 | Look in | Rare | Epic |
 |---|---:|---:|
-| End City chests | 12 |  |
+| End City chests |  | 12 |
 | Nether Fortress and Bastion Remnant chests | 10 |  |
-| Igloo and snowy village chests | 9 |  |
-| Ancient City chests | 8 |  |
-| Abandoned Mineshaft chests |  | 2 |
-| Bastion Remnant chests |  | 2 |
-| Desert Pyramid chests |  | 2 |
-| Dungeon chests |  | 2 |
-| Jungle Temple chests |  | 2 |
-| Ocean Ruin chests |  | 2 |
-| Pillager Outpost chests |  | 2 |
-| Ruined Portal chests |  | 2 |
-| Shipwreck and Buried Treasure chests |  | 2 |
-| Stronghold chests |  | 2 |
-| Trial Chamber vaults |  | 2 |
-| Village chests |  | 2 |
-| Woodland Mansion chests |  | 2 |
+| Igloo and snowy village chests |  | 9 |
+| Ancient City chests |  | 8 |
+| Abandoned Mineshaft chests | 2 |  |
+| Bastion Remnant chests | 2 |  |
+| Desert Pyramid chests | 2 |  |
+| Dungeon chests | 2 |  |
+| Jungle Temple chests | 2 |  |
+| Ocean Ruin chests | 2 |  |
+| Pillager Outpost chests | 2 |  |
+| Ruined Portal chests | 2 |  |
+| Shipwreck and Buried Treasure chests | 2 |  |
+| Stronghold chests | 2 |  |
+| Trial Chamber vaults | 2 |  |
+| Village chests | 2 |  |
+| Woodland Mansion chests | 2 |  |
 
 ## Cards by station
 
